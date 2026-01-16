@@ -1,0 +1,8 @@
+# Ignore compiled Java files
+*.class
+
+# Ignore IDE settings
+.vscode/
+
+# Ignore environment files
+.env
