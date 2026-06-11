@@ -7,7 +7,7 @@ public class DBTest {
 
         String url = "jdbc:mysql://localhost:3306/studentdb";
         String user = "root";
-        String password = "1234"; 
+        String password = "YOUR_PASSWORD_HERE";
 
         try {
             Connection con = DriverManager.getConnection(url, user, password);
